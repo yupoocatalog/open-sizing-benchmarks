@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yupoocatalog/open-sizing-benchmarks/schemas/football-soleplate-surfaces.schema.json",
+  "title": "Football Soleplate Surface Row",
+  "type": "object",
+  "required": ["code", "full_name", "stud_structure", "recommended_surface", "avoid_surface"],
+  "properties": {
+    "code": { "type": "string", "enum": ["FG", "AG", "TF", "IC", "SG", "MG"] },
+    "full_name": { "type": "string", "minLength": 2 },
+    "stud_structure": { "type": "string", "minLength": 5 },
+    "recommended_surface": { "type": "string", "minLength": 5 },
+    "avoid_surface": { "type": "string", "minLength": 5 }
+  },
+  "additionalProperties": false
+}

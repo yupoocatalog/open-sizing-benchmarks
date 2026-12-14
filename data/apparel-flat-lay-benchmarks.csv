@@ -1,0 +1,17 @@
+garment_type,fit_profile,size_label,flat_chest_cm,body_length_cm,shoulder_cm,tolerance_cm
+t-shirt,regular,S,49,68,44,1.5
+t-shirt,regular,M,52,70,46,1.5
+t-shirt,regular,L,55,72,48,1.5
+t-shirt,regular,XL,58,74,50,1.5
+t-shirt,boxy,S,54,68,50,2.0
+t-shirt,boxy,M,57,70,52,2.0
+t-shirt,boxy,L,60,72,54,2.0
+t-shirt,boxy,XL,63,74,56,2.0
+hoodie,heavyweight,S,57,66,53,2.0
+hoodie,heavyweight,M,60,68,55,2.0
+hoodie,heavyweight,L,63,70,57,2.0
+hoodie,heavyweight,XL,66,72,59,2.0
+down-jacket,insulated,S,56,65,47,2.0
+down-jacket,insulated,M,59,67,49,2.0
+down-jacket,insulated,L,62,69,51,2.0
+down-jacket,insulated,XL,65,71,53,2.0

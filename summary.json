@@ -1,0 +1,59 @@
+{
+  "datasets": {
+    "apparel-flat-lay-benchmarks": {
+      "file": "data/apparel-flat-lay-benchmarks.csv",
+      "schema": "schemas/apparel-flat-lay-benchmarks.schema.json",
+      "rows": 16,
+      "columns": [
+        "garment_type",
+        "fit_profile",
+        "size_label",
+        "flat_chest_cm",
+        "body_length_cm",
+        "shoulder_cm",
+        "tolerance_cm"
+      ]
+    },
+    "bag-device-capacity-matrix": {
+      "file": "data/bag-device-capacity-matrix.csv",
+      "schema": "schemas/bag-device-capacity-matrix.schema.json",
+      "rows": 5,
+      "columns": [
+        "device_class",
+        "device_width_cm",
+        "device_height_cm",
+        "device_depth_cm",
+        "min_bag_interior_width_cm",
+        "min_bag_interior_height_cm",
+        "min_bag_interior_depth_cm",
+        "typical_bag_category"
+      ]
+    },
+    "football-soleplate-surfaces": {
+      "file": "data/football-soleplate-surfaces.csv",
+      "schema": "schemas/football-soleplate-surfaces.schema.json",
+      "rows": 6,
+      "columns": [
+        "code",
+        "full_name",
+        "stud_structure",
+        "recommended_surface",
+        "avoid_surface"
+      ]
+    },
+    "footwear-size-conversion": {
+      "file": "data/footwear-size-conversion.csv",
+      "schema": "schemas/footwear-size-conversion.schema.json",
+      "rows": 12,
+      "columns": [
+        "eu",
+        "uk",
+        "us_men",
+        "us_women",
+        "mondopoint_cm",
+        "mondopoint_mm"
+      ]
+    }
+  },
+  "total_rows": 39
+}

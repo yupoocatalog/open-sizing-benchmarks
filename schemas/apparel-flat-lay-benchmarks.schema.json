@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yupoocatalog/open-sizing-benchmarks/schemas/apparel-flat-lay-benchmarks.schema.json",
+  "title": "Apparel Flat-Lay Benchmark Row",
+  "type": "object",
+  "required": ["garment_type", "fit_profile", "size_label", "flat_chest_cm", "body_length_cm", "shoulder_cm", "tolerance_cm"],
+  "properties": {
+    "garment_type": { "type": "string", "enum": ["t-shirt", "hoodie", "down-jacket"] },
+    "fit_profile": { "type": "string", "minLength": 2 },
+    "size_label": { "type": "string", "enum": ["XS", "S", "M", "L", "XL", "XXL"] },
+    "flat_chest_cm": { "type": "number", "minimum": 35, "maximum": 90 },
+    "body_length_cm": { "type": "number", "minimum": 50, "maximum": 100 },
+    "shoulder_cm": { "type": "number", "minimum": 32, "maximum": 75 },
+    "tolerance_cm": { "type": "number", "minimum": 0.5, "maximum": 5 }
+  },
+  "additionalProperties": false
+}

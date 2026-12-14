@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yupoocatalog/open-sizing-benchmarks/schemas/footwear-size-conversion.schema.json",
+  "title": "Footwear Size Conversion Row",
+  "type": "object",
+  "required": ["eu", "uk", "us_men", "us_women", "mondopoint_cm", "mondopoint_mm"],
+  "properties": {
+    "eu": { "type": "number", "minimum": 30, "maximum": 52 },
+    "uk": { "type": "number", "minimum": 1, "maximum": 18 },
+    "us_men": { "type": "number", "minimum": 1, "maximum": 19 },
+    "us_women": { "type": "number", "minimum": 2, "maximum": 21 },
+    "mondopoint_cm": { "type": "number", "minimum": 18, "maximum": 36 },
+    "mondopoint_mm": { "type": "integer", "minimum": 180, "maximum": 360 }
+  },
+  "additionalProperties": false
+}

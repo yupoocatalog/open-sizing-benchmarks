@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yupoocatalog/open-sizing-benchmarks/schemas/bag-device-capacity-matrix.schema.json",
+  "title": "Bag Device Capacity Row",
+  "type": "object",
+  "required": [
+    "device_class",
+    "device_width_cm",
+    "device_height_cm",
+    "device_depth_cm",
+    "min_bag_interior_width_cm",
+    "min_bag_interior_height_cm",
+    "min_bag_interior_depth_cm",
+    "typical_bag_category"
+  ],
+  "properties": {
+    "device_class": { "type": "string", "minLength": 3 },
+    "device_width_cm": { "type": "number", "exclusiveMinimum": 0 },
+    "device_height_cm": { "type": "number", "exclusiveMinimum": 0 },
+    "device_depth_cm": { "type": "number", "exclusiveMinimum": 0 },
+    "min_bag_interior_width_cm": { "type": "number", "exclusiveMinimum": 0 },
+    "min_bag_interior_height_cm": { "type": "number", "exclusiveMinimum": 0 },
+    "min_bag_interior_depth_cm": { "type": "number", "exclusiveMinimum": 0 },
+    "typical_bag_category": { "type": "string", "minLength": 3 }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,6 @@
+device_class,device_width_cm,device_height_cm,device_depth_cm,min_bag_interior_width_cm,min_bag_interior_height_cm,min_bag_interior_depth_cm,typical_bag_category
+smartphone-6.9,16.3,7.8,0.9,18.5,10.5,3.5,mini-crossbody-or-pouch
+tablet-11,25.0,17.8,0.7,27.5,20.5,6.0,medium-tote-or-sling
+laptop-13,30.5,21.5,1.5,33.0,24.0,8.5,work-tote-or-slim-brief
+laptop-14,31.3,22.1,1.6,34.0,25.0,9.0,work-tote-or-compact-backpack
+laptop-16,35.6,24.8,1.7,38.5,28.0,12.0,full-size-commuter-backpack
