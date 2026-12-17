@@ -3,7 +3,7 @@
     "apparel-flat-lay-benchmarks": {
       "file": "data/apparel-flat-lay-benchmarks.csv",
       "schema": "schemas/apparel-flat-lay-benchmarks.schema.json",
-      "rows": 16,
+      "rows": 90,
       "columns": [
         "garment_type",
         "fit_profile",
@@ -17,7 +17,7 @@
     "bag-device-capacity-matrix": {
       "file": "data/bag-device-capacity-matrix.csv",
       "schema": "schemas/bag-device-capacity-matrix.schema.json",
-      "rows": 5,
+      "rows": 18,
       "columns": [
         "device_class",
         "device_width_cm",
@@ -27,6 +27,19 @@
         "min_bag_interior_height_cm",
         "min_bag_interior_depth_cm",
         "typical_bag_category"
+      ]
+    },
+    "football-pitch-soleplate-matrix": {
+      "file": "data/football-pitch-soleplate-matrix.csv",
+      "schema": "schemas/football-pitch-soleplate-matrix.schema.json",
+      "rows": 36,
+      "columns": [
+        "pitch_surface",
+        "soleplate_code",
+        "compatibility_rating",
+        "traction_level",
+        "joint_stress_risk",
+        "usage_notes"
       ]
     },
     "football-soleplate-surfaces": {
@@ -44,7 +57,7 @@
     "footwear-size-conversion": {
       "file": "data/footwear-size-conversion.csv",
       "schema": "schemas/footwear-size-conversion.schema.json",
-      "rows": 12,
+      "rows": 32,
       "columns": [
         "eu",
         "uk",
@@ -53,7 +66,21 @@
         "mondopoint_cm",
         "mondopoint_mm"
       ]
+    },
+    "watch-case-wrist-fit": {
+      "file": "data/watch-case-wrist-fit.csv",
+      "schema": "schemas/watch-case-wrist-fit.schema.json",
+      "rows": 24,
+      "columns": [
+        "case_diameter_mm",
+        "lug_to_lug_mm",
+        "wrist_size_class",
+        "wrist_circumference_min_cm",
+        "wrist_circumference_max_cm",
+        "fit_style",
+        "wearing_notes"
+      ]
     }
   },
-  "total_rows": 39
+  "total_rows": 206
 }

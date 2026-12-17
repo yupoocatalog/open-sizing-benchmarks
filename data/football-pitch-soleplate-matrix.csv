@@ -1,0 +1,37 @@
+pitch_surface,soleplate_code,compatibility_rating,traction_level,joint_stress_risk,usage_notes
+dry-firm-natural-grass,FG,optimal,high,low,Primary design surface for molded FG studs with balanced penetration and release
+dry-firm-natural-grass,AG,acceptable,moderate,low,Slightly shorter studs reduce bite on lush grass but remain safe on dry turf
+dry-firm-natural-grass,TF,caution,low,low,Short rubber nubs lack sufficient penetration for explosive cuts on grass
+dry-firm-natural-grass,IC,avoid,low,low,Flat outsole slips easily on grass blades especially with morning dew
+dry-firm-natural-grass,SG,avoid,excessive-lock,high,Long metal studs fail to penetrate hard ground causing stud pressure and ankle torque
+dry-firm-natural-grass,MG,optimal,high,low,Versatile short conical studs perform reliably on dry to slightly firm grass
+wet-muddy-natural-grass,FG,acceptable,moderate,low,Usable in light rain though mud may clog tightly spaced bladed studs
+wet-muddy-natural-grass,AG,caution,low,low,Short hollow studs struggle to grip deep muddy turf
+wet-muddy-natural-grass,TF,avoid,low,low,Zero mud clearance leads to severe slipping on saturated grass
+wet-muddy-natural-grass,IC,avoid,low,low,Flat rubber outsole offers no traction on wet natural pitches
+wet-muddy-natural-grass,SG,optimal,high,low,Metal-tipped mixed studs cut cleanly into soft heavy ground and shed mud
+wet-muddy-natural-grass,MG,caution,moderate,low,Manageable in light drizzle but inadequate on heavy waterlogged pitches
+artificial-grass-3g-4g,FG,caution,excessive-lock,high,Aggressive bladed FG studs can lock in crumb rubber infill and increase knee strain
+artificial-grass-3g-4g,AG,optimal,high,low,Engineered specifically for 3G/4G synthetic fibers with even stud pressure and durability
+artificial-grass-3g-4g,TF,acceptable,moderate,low,Very comfortable and safe on 3G/4G pitches with slightly lower sprint bite
+artificial-grass-3g-4g,IC,caution,low,low,Usable only on dry worn artificial grass with noticeable slip risk when damp
+artificial-grass-3g-4g,SG,avoid,excessive-lock,high,Metal studs damage synthetic turf and are banned at most artificial venues
+artificial-grass-3g-4g,MG,optimal,high,low,Conical multi-ground pattern releases smoothly on modern synthetic grass
+short-pile-astro-turf,FG,avoid,excessive-lock,high,Long studs cannot penetrate thin carpet turf leading to instability and soleplate cracking
+short-pile-astro-turf,AG,caution,moderate,moderate,Can feel elevated on ultra-short sand-dressed carpet pitches
+short-pile-astro-turf,TF,optimal,high,low,Dense rubber nubs maximize grip and shock absorption on hard astro-turf cages
+short-pile-astro-turf,IC,acceptable,moderate,low,Viable on dry short-pile turf though rubber nubs grip better when damp
+short-pile-astro-turf,SG,avoid,excessive-lock,high,Metal studs cannot enter carpet backing and pose severe injury risk
+short-pile-astro-turf,MG,caution,moderate,moderate,Workable only on deeper astro-turf rather than thin concrete-backed carpets
+indoor-polished-court,FG,avoid,low,high,Hard plastic studs skid dangerously on wood/vinyl floors and damage court surfaces
+indoor-polished-court,AG,avoid,low,high,Molded studs are prohibited indoors and lack surface contact on smooth floors
+indoor-polished-court,TF,caution,moderate,moderate,Rubber nubs grip decently but often fail non-marking indoor venue rules
+indoor-polished-court,IC,optimal,high,low,Non-marking flat gum/rubber outsole maximizes court contact and lateral control
+indoor-polished-court,SG,avoid,low,high,Metal studs are strictly banned indoors and hazardous on smooth flooring
+indoor-polished-court,MG,avoid,low,high,Studded soleplate cannot grip polished indoor surfaces
+hard-street-concrete,FG,avoid,low,high,Rapid stud abrasion and high impact stress on ankles and knees
+hard-street-concrete,AG,avoid,low,high,Hollow synthetic studs wear down rapidly and offer poor shock absorption on concrete
+hard-street-concrete,TF,acceptable,high,low,Durable rubber nubs work well on rough tarmac though wear faster than flat rubber
+hard-street-concrete,IC,optimal,high,low,Flat abrasion-resistant rubber with cushioned midsole suits street futsal and asphalt
+hard-street-concrete,SG,avoid,low,high,Metal studs spark/slip on concrete and risk severe lower-limb injury
+hard-street-concrete,MG,avoid,low,high,Molded studs degrade immediately on concrete and elevate fall risk

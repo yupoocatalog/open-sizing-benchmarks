@@ -1,0 +1,25 @@
+case_diameter_mm,lug_to_lug_mm,wrist_size_class,wrist_circumference_min_cm,wrist_circumference_max_cm,fit_style,wearing_notes
+34,41.0,slim,14.0,15.9,classic,Vintage dress proportion with ample cuff clearance on slender wrists
+34,41.0,medium,16.0,17.9,compact,Understated traditional dress sizing showing generous strap visibility
+34,41.0,broad,18.0,19.9,compact,Small retro silhouette suitable only for fans of mid-century sizing
+34,41.0,xl,20.0,22.0,compact,Visually petite on very large wrists with narrow strap proportion
+36,43.5,slim,14.0,15.9,balanced,Ideal everyday proportion with lugs resting cleanly inside wrist edges
+36,43.5,medium,16.0,17.9,classic,Timeless all-rounder proportion for dress and field watches
+36,43.5,broad,18.0,19.9,compact,Refined classic dress look that slides easily under tailored cuffs
+36,43.5,xl,20.0,22.0,compact,Noticeably compact vintage presence on extra-large wrists
+38,45.5,slim,14.0,15.9,bold,Modern sports watch presence while keeping lugs within flat wrist span
+38,45.5,medium,16.0,17.9,balanced,Universal sweet spot balancing legibility and daily wearing comfort
+38,45.5,broad,18.0,19.9,classic,Clean proportional fit suited to both formal and casual straps
+38,45.5,xl,20.0,22.0,compact,Modest understated footprint ideal for low-profile dress wear
+40,47.5,slim,14.0,15.9,oversized,Lugs approach wrist edges on flatter slim wrists; check curved lugs
+40,47.5,medium,16.0,17.9,balanced,Contemporary standard for dive watches and everyday steel sports models
+40,47.5,broad,18.0,19.9,balanced,Well-proportioned daily driver with comfortable lug-to-wrist ratio
+40,47.5,xl,20.0,22.0,classic,Refined versatile everyday sizing without bulk
+42,49.5,slim,14.0,15.9,oversized,Likely lug overhang on slim wrists reducing bracelet contour comfort
+42,49.5,medium,16.0,17.9,bold,Pronounced chronograph or tool-watch wrist presence; verify lug curve
+42,49.5,broad,18.0,19.9,balanced,Strong natural fit for divers and multi-subdial chronographs
+42,49.5,xl,20.0,22.0,balanced,Proportional modern daily size with balanced case-to-strap mass
+44,52.0,slim,14.0,15.9,oversized,Significant lug overhang and case height imbalance on slender wrists
+44,52.0,medium,16.0,17.9,oversized,Very large statement piece suited mainly for short-lug cushion cases
+44,52.0,broad,18.0,19.9,bold,Confident large tool-watch or pilot-watch presence without overhang
+44,52.0,xl,20.0,22.0,balanced,Natural full-sized fit for extra-large wrists with comfortable lug clearance

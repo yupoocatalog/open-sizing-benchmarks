@@ -1,0 +1,69 @@
+{
+  "profile": "tabular-data-package",
+  "name": "open-sizing-benchmarks",
+  "title": "Open Sizing & Carry Benchmarks (CC BY 4.0)",
+  "version": "1.1.0",
+  "description": "Schema-validated public reference tables covering international footwear sizing, football boot outsole compatibility, flat-lay garment benchmarks, bag device-clearance dimensions, and watch case-to-wrist sizing.",
+  "homepage": "https://yupooo.net/en/categories",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yupoo Catalog Buying & Sizing Guides",
+      "path": "https://yupooo.net/en/guides/how-to-buy-from-yupoo"
+    },
+    {
+      "title": "Yupoo Catalog Open Methodology Documentation",
+      "path": "https://yupoocatalog.github.io/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "footwear-size-conversion",
+      "path": "data/footwear-size-conversion.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "ISO 9407 Mondopoint (CM/MM) to EU 34-50, UK, US Men, and US Women footwear size conversion table"
+    },
+    {
+      "name": "football-soleplate-surfaces",
+      "path": "data/football-soleplate-surfaces.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Standard football outsole codes (FG, AG, TF, IC, SG, MG), stud structures, and recommended pitch surfaces"
+    },
+    {
+      "name": "football-pitch-soleplate-matrix",
+      "path": "data/football-pitch-soleplate-matrix.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "36-cell pitch surface vs outsole code compatibility, traction level, and joint-stress risk matrix"
+    },
+    {
+      "name": "apparel-flat-lay-benchmarks",
+      "path": "data/apparel-flat-lay-benchmarks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Flat-lay garment measurement benchmarks (XS-XXL) across 8 apparel types and 15 fit profiles"
+    },
+    {
+      "name": "bag-device-capacity-matrix",
+      "path": "data/bag-device-capacity-matrix.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Device and carry-item dimensions vs minimum recommended bag interior dimensions across 18 classes"
+    },
+    {
+      "name": "watch-case-wrist-fit",
+      "path": "data/watch-case-wrist-fit.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Watch case diameter (34-44mm) and lug-to-lug proportions across 4 wrist circumference classes"
+    }
+  ]
+}

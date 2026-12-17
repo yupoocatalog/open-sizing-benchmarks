@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yupoocatalog/open-sizing-benchmarks/schemas/football-pitch-soleplate-matrix.schema.json",
+  "title": "Football Pitch vs Soleplate Compatibility Row",
+  "type": "object",
+  "required": [
+    "pitch_surface",
+    "soleplate_code",
+    "compatibility_rating",
+    "traction_level",
+    "joint_stress_risk",
+    "usage_notes"
+  ],
+  "properties": {
+    "pitch_surface": {
+      "type": "string",
+      "enum": [
+        "dry-firm-natural-grass",
+        "wet-muddy-natural-grass",
+        "artificial-grass-3g-4g",
+        "short-pile-astro-turf",
+        "indoor-polished-court",
+        "hard-street-concrete"
+      ]
+    },
+    "soleplate_code": { "type": "string", "enum": ["FG", "AG", "TF", "IC", "SG", "MG"] },
+    "compatibility_rating": { "type": "string", "enum": ["optimal", "acceptable", "caution", "avoid"] },
+    "traction_level": { "type": "string", "enum": ["high", "moderate", "low", "excessive-lock"] },
+    "joint_stress_risk": { "type": "string", "enum": ["low", "moderate", "high"] },
+    "usage_notes": { "type": "string", "minLength": 10 }
+  },
+  "additionalProperties": false
+}

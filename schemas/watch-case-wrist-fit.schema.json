@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yupoocatalog/open-sizing-benchmarks/schemas/watch-case-wrist-fit.schema.json",
+  "title": "Watch Case Diameter vs Wrist Circumference Fit Row",
+  "type": "object",
+  "required": [
+    "case_diameter_mm",
+    "lug_to_lug_mm",
+    "wrist_size_class",
+    "wrist_circumference_min_cm",
+    "wrist_circumference_max_cm",
+    "fit_style",
+    "wearing_notes"
+  ],
+  "properties": {
+    "case_diameter_mm": { "type": "integer", "minimum": 28, "maximum": 52 },
+    "lug_to_lug_mm": { "type": "number", "minimum": 34, "maximum": 62 },
+    "wrist_size_class": { "type": "string", "enum": ["slim", "medium", "broad", "xl"] },
+    "wrist_circumference_min_cm": { "type": "number", "minimum": 12, "maximum": 25 },
+    "wrist_circumference_max_cm": { "type": "number", "minimum": 13, "maximum": 26 },
+    "fit_style": { "type": "string", "enum": ["compact", "classic", "balanced", "bold", "oversized"] },
+    "wearing_notes": { "type": "string", "minLength": 10 }
+  },
+  "additionalProperties": false
+}

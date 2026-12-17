@@ -57,13 +57,33 @@ def main():
 
         # Domain-specific cross-field assertions
         if csv_path.stem == "footwear-size-conversion":
+            prev_eu = 0
+            prev_mm = 0
             for r in rows:
                 assert round(r["mondopoint_cm"] * 10) == r["mondopoint_mm"], f"mm/cm mismatch: {r}"
+                assert r["eu"] > prev_eu, f"Non-monotonic EU size: {r}"
+                assert r["mondopoint_mm"] > prev_mm, f"Non-monotonic mondopoint_mm: {r}"
+                prev_eu = r["eu"]
+                prev_mm = r["mondopoint_mm"]
         elif csv_path.stem == "bag-device-capacity-matrix":
             for r in rows:
                 assert r["min_bag_interior_width_cm"] > r["device_width_cm"]
                 assert r["min_bag_interior_height_cm"] > r["device_height_cm"]
                 assert r["min_bag_interior_depth_cm"] > r["device_depth_cm"]
+        elif csv_path.stem == "watch-case-wrist-fit":
+            for r in rows:
+                assert r["lug_to_lug_mm"] > r["case_diameter_mm"], f"lug_to_lug <= case_diameter: {r}"
+                assert r["wrist_circumference_max_cm"] > r["wrist_circumference_min_cm"]
+        elif csv_path.stem == "apparel-flat-lay-benchmarks":
+            size_order = {"XS": 0, "S": 1, "M": 2, "L": 3, "XL": 4, "XXL": 5}
+            groups = {}
+            for r in rows:
+                groups.setdefault((r["garment_type"], r["fit_profile"]), []).append(r)
+            for key, grp in groups.items():
+                grp_sorted = sorted(grp, key=lambda x: size_order[x["size_label"]])
+                for a, b in zip(grp_sorted, grp_sorted[1:]):
+                    assert b["flat_chest_cm"] > a["flat_chest_cm"], f"Non-monotonic chest in {key}: {a} -> {b}"
+                    assert b["body_length_cm"] > a["body_length_cm"], f"Non-monotonic length in {key}: {a} -> {b}"
 
         summary["datasets"][csv_path.stem] = {
             "file": f"data/{csv_path.name}",

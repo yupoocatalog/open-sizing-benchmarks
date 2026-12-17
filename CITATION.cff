@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these reference tables in research, documentation, or sizing tools, please cite this dataset as below."
+type: dataset
+title: "Open Sizing & Carry Benchmarks (CC BY 4.0)"
+version: "1.1.0"
+date-released: "2026-12-17"
+license: "CC-BY-4.0"
+url: "https://yupooo.net/en/guides/how-to-buy-from-yupoo"
+repository-code: "https://github.com/yupoocatalog/open-sizing-benchmarks"
+abstract: >-
+  Machine-readable, JSON-Schema-validated public reference tables covering ISO 9407
+  international footwear sizing (EU 34-50), football outsole surface compatibility,
+  flat-lay garment grading benchmarks across 8 apparel categories, bag interior
+  device-clearance requirements, and watch case-to-wrist sizing proportions.
+authors:
+  - name: "Yupoo Catalog"
+    website: "https://yupooo.net/en"
+keywords:
+  - footwear-sizing
+  - mondopoint
+  - iso-9407
+  - apparel-measurements
+  - flat-lay-sizing
+  - football-soleplate
+  - bag-capacity
+  - watch-sizing
+  - open-data
+  - ecommerce-reference
